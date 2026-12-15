@@ -230,15 +230,15 @@ private enum DemoRSA {
         })
     }
 
-    func control(shutdown: Bool = false, _ action: (@escaping (WaveNoteError?) -> Void) -> Void) {
+    func control(shutdown: Bool = false, confirmation: String? = nil, _ action: (@escaping (WaveNoteError?) -> Void) -> Void) {
         guard let token = flow.beginSetting() else { status = "设备忙碌，请等待当前操作完成。"; changed?(); return }
-        status = shutdown ? "正在请求关机，等待设备确认…" : "正在保存，等待设备回读…"; changed?()
+        status = shutdown ? "正在请求关机，等待设备确认…" : confirmation != nil ? "正在保存，等待设备确认…" : "正在保存，等待设备回读…"; changed?()
         action { [weak self] error in
             guard let self else { return }
             // 关机可能先断连，再返回结果未确认；保留该操作结果，但不得覆盖新会话。
             guard self.flow.accepts(token) || (shutdown && !self.flow.ready && self.flow.generation == token + 1) else { return }
             _ = self.flow.finish(token)
-            self.status = error.map(Self.errorText) ?? (shutdown ? "设备已确认关机请求" : "已保存并确认设备状态")
+            self.status = error.map(Self.errorText) ?? confirmation ?? (shutdown ? "设备已确认关机请求" : "已保存并确认设备状态")
             self.changed?()
         }
     }

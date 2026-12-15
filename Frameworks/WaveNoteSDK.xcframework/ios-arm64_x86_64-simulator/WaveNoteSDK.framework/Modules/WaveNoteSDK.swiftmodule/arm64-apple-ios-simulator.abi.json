@@ -7493,6 +7493,62 @@
           },
           {
             "kind": "Function",
+            "name": "setMaximumRecordingDuration",
+            "printedName": "setMaximumRecordingDuration(hours:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WaveNoteSDK.WaveNoteError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "WaveNoteSDK.WaveNoteError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WaveNoteError",
+                        "printedName": "WaveNoteSDK.WaveNoteError",
+                        "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteDeviceSettings(im)setMaximumRecordingDurationWithHours:completion:",
+            "mangledName": "$s11WaveNoteSDK0aB14DeviceSettingsC27setMaximumRecordingDuration5hours10completionySi_yAA0aB5ErrorCSgctF",
+            "moduleName": "WaveNoteSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setUSBEnabled",
             "printedName": "setUSBEnabled(_:completion:)",
             "children": [
@@ -23533,28 +23589,28 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 13661,
+      "offset": 14061,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 14613,
+      "offset": 15013,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 20708,
+      "offset": 21108,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 21116,
+      "offset": 21516,
       "length": 5,
       "value": "false"
     },
@@ -23820,14 +23876,14 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "Dictionary",
-      "offset": 27229,
+      "offset": 27409,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 34736,
+      "offset": 34916,
       "length": 5,
       "value": "false"
     },
@@ -23862,49 +23918,56 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 12806,
+      "offset": 1073,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 12831,
+      "offset": 12848,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 12855,
+      "offset": 12873,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12897,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "StringLiteral",
-      "offset": 18275,
+      "offset": 18317,
       "length": 19,
       "value": "\"operationDeadline\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "Dictionary",
-      "offset": 18697,
+      "offset": 18739,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 18724,
+      "offset": 18766,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 18743,
+      "offset": 18785,
       "length": 5,
       "value": "false"
     },
@@ -24359,7 +24422,7 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "StringLiteral",
-      "offset": 31471,
+      "offset": 32286,
       "length": 25,
       "value": "\"downloadStopUnconfirmed\""
     },
@@ -25536,426 +25599,426 @@
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
       "offset": 3410,
-      "length": 3507,
-      "value": "[(100, (\"query_recording_state\", \"查询录音状态\")), (101, (\"query_call_microphone\", \"查询通话麦克风状态\")), (102, (\"query_hardware_info\", \"查询设备硬件信息\")), (103, (\"query_battery_level\", \"查询电量\")), (104, (\"query_charging_state\", \"查询充电状态\")), (105, (\"query_microphone_gain\", \"查询麦克风增益\")), (106, (\"query_vibration_gain\", \"查询振动传感器增益\")), (107, (\"query_bitrate\", \"查询音频码率\")), (108, (\"query_audio_quality\", \"查询音频质量\")), (109, (\"query_live_streaming\", \"查询边录边传开关\")), (110, (\"query_device_log\", \"查询设备日志开关\")), (111, (\"query_serial_log\", \"查询串口日志开关\")), (112, (\"query_activation_state\", \"查询硬件激活状态\")), (113, (\"query_device_storage\", \"查询设备存储\")), (114, (\"query_auto_power_off\", \"查询自动关机时间\")), (115, (\"query_wifi_version\", \"查询 Wi-Fi 固件版本\")), (116, (\"query_usb_connection\", \"查询 USB 连接状态\")), (200, (\"start_recording\", \"开始录音\")), (201, (\"stop_recording\", \"停止录音\")), (202, (\"pause_recording\", \"暂停录音\")), (203, (\"resume_recording\", \"恢复录音\")), (204, (\"set_microphone_gain\", \"设置麦克风增益\")), (205, (\"set_vibration_gain\", \"设置振动传感器增益\")), (206, (\"set_auto_power_off\", \"设置自动关机时间\")), (207, (\"set_device_name\", \"设置设备名称\")), (208, (\"shutdown_device\", \"关闭设备\")), (212, (\"restore_settings\", \"恢复设备设置\")), (213, (\"set_hotspot_name\", \"设置热点名称\")), (214, (\"enable_usb_access\", \"开启 USB 访问\")), (215, (\"disable_usb_access\", \"关闭 USB 访问\")), (216, (\"synchronize_time\", \"同步设备时间\")), (217, (\"open_wifi_hotspot\", \"开启 Wi-Fi 热点\")), (218, (\"close_wifi_hotspot\", \"关闭 Wi-Fi 热点\")), (219, (\"set_bitrate\", \"设置音频码率\")), (220, (\"set_audio_quality\", \"设置音频质量\")), (221, (\"set_live_streaming\", \"设置边录边传开关\")), (222, (\"set_device_log\", \"设置设备日志开关\")), (223, (\"set_serial_log\", \"设置串口日志开关\")), (224, (\"activate_device\", \"激活设备\")), (225, (\"deactivate_device\", \"取消硬件激活\")), (226, (\"erase_device_contents\", \"清空设备内容\")), (280, (\"reboot_device\", \"重启设备\")), (300, (\"download_file\", \"下载文件\")), (301, (\"file_transfer_end\", \"文件传输结束通知\")), (302, (\"query_file_page\", \"查询文件列表分页\")), (304, (\"query_file_count\", \"查询文件数量\")), (305, (\"delete_device_file\", \"删除设备文件\")), (306, (\"stop_file_transfer\", \"停止文件传输\")), (307, (\"start_live_audio\", \"开始实时音频接收\")), (308, (\"live_audio_end\", \"实时音频结束通知\")), (309, (\"stop_live_audio\", \"停止实时音频接收\")), (400, (\"prepare_firmware_update\", \"准备固件升级\")), (401, (\"confirm_firmware_range\", \"确认固件传输区间\")), (402, (\"finish_firmware_range\", \"完成固件区间传输\")), (403, (\"firmware_update_status\", \"固件升级状态通知\")), (1001, (\"submit_device_signature\", \"提交设备签名\")), (1002, (\"negotiate_session\", \"协商安全会话\")), (1003, (\"confirm_secure_session\", \"确认安全会话\"))]"
+      "length": 3596,
+      "value": "[(100, (\"query_recording_state\", \"查询录音状态\")), (101, (\"query_call_microphone\", \"查询通话麦克风状态\")), (102, (\"query_hardware_info\", \"查询设备硬件信息\")), (103, (\"query_battery_level\", \"查询电量\")), (104, (\"query_charging_state\", \"查询充电状态\")), (105, (\"query_microphone_gain\", \"查询麦克风增益\")), (106, (\"query_vibration_gain\", \"查询振动传感器增益\")), (107, (\"query_bitrate\", \"查询音频码率\")), (108, (\"query_audio_quality\", \"查询音频质量\")), (109, (\"query_live_streaming\", \"查询边录边传开关\")), (110, (\"query_device_log\", \"查询设备日志开关\")), (111, (\"query_serial_log\", \"查询串口日志开关\")), (112, (\"query_activation_state\", \"查询硬件激活状态\")), (113, (\"query_device_storage\", \"查询设备存储\")), (114, (\"query_auto_power_off\", \"查询自动关机时间\")), (115, (\"query_wifi_version\", \"查询 Wi-Fi 固件版本\")), (116, (\"query_usb_connection\", \"查询 USB 连接状态\")), (200, (\"start_recording\", \"开始录音\")), (201, (\"stop_recording\", \"停止录音\")), (202, (\"pause_recording\", \"暂停录音\")), (203, (\"resume_recording\", \"恢复录音\")), (204, (\"set_microphone_gain\", \"设置麦克风增益\")), (205, (\"set_vibration_gain\", \"设置振动传感器增益\")), (206, (\"set_auto_power_off\", \"设置自动关机时间\")), (207, (\"set_device_name\", \"设置设备名称\")), (208, (\"shutdown_device\", \"关闭设备\")), (212, (\"restore_settings\", \"恢复设备设置\")), (213, (\"set_hotspot_name\", \"设置热点名称\")), (214, (\"enable_usb_access\", \"开启 USB 访问\")), (215, (\"disable_usb_access\", \"关闭 USB 访问\")), (216, (\"synchronize_time\", \"同步设备时间\")), (217, (\"open_wifi_hotspot\", \"开启 Wi-Fi 热点\")), (218, (\"close_wifi_hotspot\", \"关闭 Wi-Fi 热点\")), (219, (\"set_bitrate\", \"设置音频码率\")), (220, (\"set_audio_quality\", \"设置音频质量\")), (221, (\"set_live_streaming\", \"设置边录边传开关\")), (222, (\"set_device_log\", \"设置设备日志开关\")), (223, (\"set_serial_log\", \"设置串口日志开关\")), (224, (\"activate_device\", \"激活设备\")), (225, (\"deactivate_device\", \"取消硬件激活\")), (226, (\"erase_device_contents\", \"清空设备内容\")), (229, (\"set_maximum_recording_duration\", \"设置单个录音文件最长时长\")), (280, (\"reboot_device\", \"重启设备\")), (300, (\"download_file\", \"下载文件\")), (301, (\"file_transfer_end\", \"文件传输结束通知\")), (302, (\"query_file_page\", \"查询文件列表分页\")), (304, (\"query_file_count\", \"查询文件数量\")), (305, (\"delete_device_file\", \"删除设备文件\")), (306, (\"stop_file_transfer\", \"停止文件传输\")), (307, (\"start_live_audio\", \"开始实时音频接收\")), (308, (\"live_audio_end\", \"实时音频结束通知\")), (309, (\"stop_live_audio\", \"停止实时音频接收\")), (400, (\"prepare_firmware_update\", \"准备固件升级\")), (401, (\"confirm_firmware_range\", \"确认固件传输区间\")), (402, (\"finish_firmware_range\", \"完成固件区间传输\")), (403, (\"firmware_update_status\", \"固件升级状态通知\")), (1001, (\"submit_device_signature\", \"提交设备签名\")), (1002, (\"negotiate_session\", \"协商安全会话\")), (1003, (\"confirm_secure_session\", \"确认安全会话\"))]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
-      "offset": 6975,
+      "offset": 7064,
       "length": 2688,
       "value": "[(1001, (\"bluetooth_unavailable\", \"蓝牙不可用\")), (1002, (\"scan_timed_out\", \"扫描超时\")), (1003, (\"connection_failed\", \"连接或传输写入失败\")), (1004, (\"device_bound_to_another_user\", \"设备属于其他用户\")), (1005, (\"connection_busy\", \"当前连接或操作繁忙\")), (1007, (\"binding_rejected\", \"绑定请求被拒绝\")), (1008, (\"unbinding_requires_ready_connection\", \"解绑需要已就绪连接\")), (1009, (\"cloud_unbind_failed\", \"云端解绑失败\")), (1011, (\"unbinding_operation_conflict\", \"解绑与当前操作冲突\")), (1012, (\"authentication_credential_invalid_or_expired\", \"登录凭据无效或已过期\")), (1013, (\"identity_provider_unavailable\", \"身份适配器不可用\")), (1014, (\"device_not_bound\", \"设备未绑定或没有重连记录\")), (1015, (\"invalid_configuration\", \"SDK 配置无效\")), (1016, (\"stale_discovery\", \"扫描设备快照已过期\")), (1017, (\"operation_cancelled\", \"SDK 操作已取消，不代表设备已停止或回滚\")), (1018, (\"identity_timed_out\", \"身份操作超时\")), (1101, (\"not_connected\", \"设备尚未就绪\")), (1102, (\"command_timed_out\", \"命令超时，执行结果未确认\")), (1103, (\"invalid_device_response\", \"设备响应无效\")), (1104, (\"unsupported_feature\", \"功能不受支持\")), (1106, (\"operation_blocked\", \"操作无法提交\")), (1201, (\"invalid_parameter\", \"操作参数无效\")), (1202, (\"device_rejected\", \"设备拒绝命令或回读校验失败\")), (1203, (\"operation_outcome_unknown\", \"操作结果未确认\")), (1204, (\"file_io_failed\", \"本地文件读写失败\")), (1205, (\"incomplete_transfer\", \"数据传输不完整\")), (1206, (\"network_unavailable\", \"Wi-Fi 或网络连接不可用\")), (1207, (\"buffer_overflow\", \"内部缓冲区超过上限\")), (1208, (\"firmware_upgrade_failed\", \"设备报告固件升级失败\")), (1301, (\"ota_recording_active\", \"请先结束录音\")), (1302, (\"ota_file_transfer_active\", \"请等待文件传输完成\")), (1303, (\"ota_live_audio_active\", \"请先结束实时音频\")), (1304, (\"ota_wifi_active\", \"请等待设备恢复蓝牙连接\")), (1305, (\"ota_already_in_progress\", \"请等待当前升级结束\")), (1306, (\"ota_usb_active\", \"请先断开 USB\")), (1307, (\"ota_device_busy\", \"设备忙，请等待当前操作完成\")), (1308, (\"ota_device_state_unavailable\", \"无法确认设备状态，请重新连接后重试\")), (1309, (\"ota_power_insufficient\", \"设备电量不足，请充电后重试\"))]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9727,
+      "offset": 9816,
       "length": 18,
       "value": "\"1003:connectGATT\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9778,
+      "offset": 9867,
       "length": 23,
       "value": "\"1003:discoverServices\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9836,
+      "offset": 9925,
       "length": 30,
       "value": "\"1003:discoverCharacteristics\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9908,
+      "offset": 9997,
       "length": 31,
       "value": "\"1003:characteristicProperties\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9981,
+      "offset": 10070,
       "length": 16,
       "value": "\"1003:subscribe\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10040,
+      "offset": 10129,
       "length": 29,
       "value": "\"1003:subscribeNotifications\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10112,
+      "offset": 10201,
       "length": 15,
       "value": "\"1103:auth1003\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10168,
+      "offset": 10257,
       "length": 17,
       "value": "\"1103:authCommit\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10226,
+      "offset": 10315,
       "length": 15,
       "value": "\"1202:auth1001\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10276,
+      "offset": 10365,
       "length": 15,
       "value": "\"1202:auth1002\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10326,
+      "offset": 10415,
       "length": 21,
       "value": "\"1001:scanPermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10385,
+      "offset": 10474,
       "length": 24,
       "value": "\"1001:connectPermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10447,
+      "offset": 10536,
       "length": 22,
       "value": "\"1001:writePermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10507,
+      "offset": 10596,
       "length": 20,
       "value": "\"1206:tcpConnection\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10559,
+      "offset": 10648,
       "length": 24,
       "value": "\"1206:tcpConnectTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10616,
+      "offset": 10705,
       "length": 20,
       "value": "\"1106:encodeCommand\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10670,
+      "offset": 10759,
       "length": 25,
       "value": "\"1106:maximumWriteLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10727,
+      "offset": 10816,
       "length": 12,
       "value": "\"1003:write\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10766,
+      "offset": 10855,
       "length": 31,
       "value": "\"1205:downloadPositionMismatch\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10834,
+      "offset": 10923,
       "length": 22,
       "value": "\"1205:livePositionGap\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10884,
+      "offset": 10973,
       "length": 20,
       "value": "\"1202:deviceCommand\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10938,
+      "offset": 11027,
       "length": 16,
       "value": "\"1202:liveStart\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10988,
+      "offset": 11077,
       "length": 22,
       "value": "\"1202:settingReadback\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11046,
+      "offset": 11135,
       "length": 22,
       "value": "\"1103:integerResponse\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11101,
+      "offset": 11190,
       "length": 15,
       "value": "\"1103:hardware\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11152,
+      "offset": 11241,
       "length": 14,
       "value": "\"1103:opusTOC\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11197,
+      "offset": 11286,
       "length": 16,
       "value": "\"1103:opusCount\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11244,
+      "offset": 11333,
       "length": 19,
       "value": "\"1103:opusDuration\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11294,
+      "offset": 11383,
       "length": 17,
       "value": "\"1103:opusLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11342,
+      "offset": 11431,
       "length": 19,
       "value": "\"1103:opusChannels\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11394,
+      "offset": 11483,
       "length": 19,
       "value": "\"1103:resumeOffset\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11449,
+      "offset": 11538,
       "length": 17,
       "value": "\"1103:wifiHeader\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11501,
+      "offset": 11590,
       "length": 19,
       "value": "\"1103:wifiChecksum\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11557,
+      "offset": 11646,
       "length": 21,
       "value": "\"1103:wifiFileLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11612,
+      "offset": 11701,
       "length": 24,
       "value": "\"1103:downloadStartFile\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11674,
+      "offset": 11763,
       "length": 25,
       "value": "\"1003:connectionDeadline\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11738,
+      "offset": 11827,
       "length": 15,
       "value": "\"1018:identity\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11790,
+      "offset": 11879,
       "length": 23,
       "value": "\"1013:identityProvider\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11849,
+      "offset": 11938,
       "length": 22,
       "value": "\"1013:deviceSignature\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11910,
+      "offset": 11999,
       "length": 18,
       "value": "\"1013:userKeyPair\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11963,
+      "offset": 12052,
       "length": 21,
       "value": "\"1012:checkOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12023,
+      "offset": 12112,
       "length": 23,
       "value": "\"1012:connectOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12085,
+      "offset": 12174,
       "length": 21,
       "value": "\"1004:checkOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12139,
+      "offset": 12228,
       "length": 23,
       "value": "\"1004:connectOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12195,
+      "offset": 12284,
       "length": 30,
       "value": "\"1203:downloadStopUnconfirmed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12261,
+      "offset": 12350,
       "length": 25,
       "value": "\"1207:downloadWriterSlow\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12320,
+      "offset": 12409,
       "length": 24,
       "value": "\"1207:audioConsumerSlow\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12374,
+      "offset": 12463,
       "length": 22,
       "value": "\"1205:liveIdleTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12424,
+      "offset": 12513,
       "length": 18,
       "value": "\"1205:firmwareEOF\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12477,
+      "offset": 12566,
       "length": 18,
       "value": "\"1205:otaCoverage\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12534,
+      "offset": 12623,
       "length": 26,
       "value": "\"1205:otaPrematureSuccess\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12599,
+      "offset": 12688,
       "length": 22,
       "value": "\"1208:deviceOTAStatus\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12655,
+      "offset": 12744,
       "length": 25,
       "value": "\"1206:hotspotJoinTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12711,
+      "offset": 12800,
       "length": 25,
       "value": "\"1206:wifiConnectTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12770,
+      "offset": 12859,
       "length": 17,
       "value": "\"1206:tcpConnect\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12819,
+      "offset": 12908,
       "length": 24,
       "value": "\"1204:diagnosticStorage\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12868,
+      "offset": 12957,
       "length": 16,
       "value": "\"1204:featureIO\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12909,
+      "offset": 12998,
       "length": 14,
       "value": "\"1204:feature\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
-      "offset": 17857,
+      "offset": 17946,
       "length": 802,
       "value": "[(1, (\"query_setting\", \"查询设备设置\")), (2, (\"set_setting\", \"修改设备设置\")), (3, (\"control_recording\", \"查询或控制录音\")), (4, (\"query_file_count\", \"查询文件数量\")), (5, (\"query_file_page\", \"查询文件分页\")), (6, (\"list_files\", \"读取完整文件列表\")), (7, (\"delete_file\", \"删除设备文件\")), (8, (\"download_file\", \"下载文件\")), (9, (\"start_live_audio\", \"开始实时音频\")), (10, (\"stop_live_audio\", \"停止实时音频\")), (11, (\"open_wifi\", \"开启 Wi-Fi 快传\")), (12, (\"close_wifi\", \"关闭 Wi-Fi 快传\")), (13, (\"update_firmware\", \"更新固件\")), (15, (\"update_bluetooth_firmware\", \"更新蓝牙固件\")), (14, (\"maintain_device\", \"设备维护\"))]"
     },

@@ -555,7 +555,8 @@ final class SettingsController: UITableViewController {
             ("隐私与安全", [Row(title: "USB 访问", value: DemoValues.usb(s?.usbEnabled?.intValue), action: { self.usb() }),
                        Row(title: "设备文件 Log", value: s?.deviceLog == 1 ? "打开" : s?.deviceLog == 0 ? "关闭" : "未知")]),
             ("高级录音设置", [Row(title: "麦克风增益", value: value(s?.microphoneGain), action: { self.gain(microphone: true) }),
-                           Row(title: "振动传感器增益", value: value(s?.vibrationGain), action: { self.gain(microphone: false) })]),
+                           Row(title: "振动传感器增益", value: value(s?.vibrationGain), action: { self.gain(microphone: false) }),
+                           Row(title: "录音文件时长", value: "1–5 小时", action: { self.chooseRecordingDuration() })]),
             ("连接管理", [Row(title: "断开连接", value: "", action: { self.model.disconnect() }),
                         Row(title: "解绑设备", value: "", action: { self.confirm("解绑设备", "仅解除本机演示账户归属，不清空设备内容。") { self.model.unbind() } }),
                         Row(title: "解绑设备并清空内容", value: "", action: { self.confirm("解绑设备并清空内容", "R202 将解除本机演示账户归属并永久清空设备内容，此操作不可恢复；其他设备仅解绑。") { self.model.unbind(eraseDeviceFiles: true) } })])
@@ -613,6 +614,20 @@ final class SettingsController: UITableViewController {
     }
     private func autoPower() {
         let page = PowerController(model: model); navigationController?.pushViewController(page, animated: true)
+    }
+    private func chooseRecordingDuration() {
+        let alert = UIAlertController(title: "录音文件时长", message: "达到所选时长后，设备创建新文件并继续录音。", preferredStyle: .alert)
+        for hours in 1...5 {
+            let title = hours == 5 ? "5 小时（设备默认）" : "\(hours) 小时"
+            alert.addAction(UIAlertAction(title: title, style: .default) { [weak self] _ in
+                guard let self, self.model.flow.ready else { return }
+                self.model.control(confirmation: "录音文件时长已设为 \(hours) 小时") {
+                    self.model.sdk.deviceSettings.setMaximumRecordingDuration(hours: hours, completion: $0)
+                }
+            })
+        }
+        alert.addAction(UIAlertAction(title: "取消", style: .cancel))
+        present(alert, animated: true)
     }
     private func confirm(_ title: String, _ message: String, action: @escaping () -> Void) {
         let alert = UIAlertController(title: title, message: message, preferredStyle: .alert)

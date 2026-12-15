@@ -206,6 +206,7 @@ import _SwiftConcurrencyShims
   @objc @_Concurrency::MainActor final public func setMicrophoneGain(_ value: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
   @objc @_Concurrency::MainActor final public func setVibrationGain(_ value: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
   @objc @_Concurrency::MainActor final public func setAutoPowerOff(minutes: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
+  @objc @_Concurrency::MainActor final public func setMaximumRecordingDuration(hours: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
   @objc @_Concurrency::MainActor final public func setUSBEnabled(_ enabled: Swift::Bool, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
   @objc @_Concurrency::MainActor final public func setBitrate(_ kbps: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)
   @objc @_Concurrency::MainActor final public func setQuality(_ quality: Swift::Int, completion: @escaping (WaveNoteSDK::WaveNoteError?) -> Swift::Void)

@@ -538,6 +538,9 @@ SWIFT_CLASS("_TtC11WaveNoteSDK22WaveNoteDeviceSettings")
 /// \param completion 主线程回调一次；回读一致时为 nil，否则返回错误。
 ///
 - (void)setAutoPowerOffWithMinutes:(NSInteger)minutes completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
+/// 设置单个录音文件的最长时长，单位为小时，范围为 1…5，设备默认为 5 小时。
+/// 达到上限后设备创建新文件并继续录音。设备确认后在主线程完成回调。
+- (void)setMaximumRecordingDurationWithHours:(NSInteger)hours completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
 /// 设置 USB 功能开关，并回读硬件信息中的开关状态。
 /// 此开关与 snapshot.usbConnected 表示的实际 USB 连接状态不同。
 /// \param enabled true 开启 USB 功能，false 关闭；关闭操作允许在已知 USB 连接时提交。
