@@ -138,7 +138,7 @@ final class LocalAudioController {
    | `DEV_AUTH_USER_PUBLIC_KEY_SPKI_B64`   | 当前开发用户的公钥（SPKI）。                 |
    | `DEV_AUTH_USER_PRIVATE_KEY_PKCS8_B64` | 与上述公钥配对的当前开发用户私钥（PKCS#8）。 |
 
-`Secrets.plist` 已被 Git 忽略，并作为 Demo 的应用资源读取。生产环境应由 `WaveNoteIdentityProvider` 从可信服务或安全存储获取签名与用户密钥材料，绝不能将生产私钥打包进 App。
+`App/Config/Secrets.example.plist` 是提交到 Git 的空白模板。填写真实值的 `Secrets.plist` 已被 Git 忽略，只用于本地联调。iOS Demo 将它作为应用资源，因此用它构建的测试包也含开发私钥，请勿分发。生产环境应由 `WaveNoteIdentityProvider` 从可信服务或安全存储获取签名与用户密钥材料，签名服务私钥应留在服务端。
 
 ## 初始化与连接
 
