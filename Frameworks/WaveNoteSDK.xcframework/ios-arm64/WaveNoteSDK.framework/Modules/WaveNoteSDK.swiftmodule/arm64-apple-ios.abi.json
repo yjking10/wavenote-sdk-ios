@@ -26899,7 +26899,7 @@
       "kind": "StringLiteral",
       "offset": 419,
       "length": 7,
-      "value": "\"0.2.8\""
+      "value": "\"0.3.0\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
