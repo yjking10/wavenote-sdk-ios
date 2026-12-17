@@ -8740,6 +8740,178 @@
           },
           {
             "kind": "Function",
+            "name": "listLocalAudio",
+            "printedName": "listLocalAudio(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([WaveNoteSDK.WaveNoteLocalAudio]?, WaveNoteSDK.WaveNoteError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([WaveNoteSDK.WaveNoteLocalAudio]?, WaveNoteSDK.WaveNoteError?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[WaveNoteSDK.WaveNoteLocalAudio]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[WaveNoteSDK.WaveNoteLocalAudio]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "WaveNoteLocalAudio",
+                                "printedName": "WaveNoteSDK.WaveNoteLocalAudio",
+                                "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteLocalAudio"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "WaveNoteSDK.WaveNoteError?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "WaveNoteError",
+                            "printedName": "WaveNoteSDK.WaveNoteError",
+                            "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteError"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteFiles(im)listLocalAudioWithCompletion:",
+            "mangledName": "$s11WaveNoteSDK0aB5FilesC14listLocalAudio10completionyySayAA0abfG0CGSg_AA0aB5ErrorCSgtc_tF",
+            "moduleName": "WaveNoteSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "listLocalAudio",
+            "printedName": "listLocalAudio(serialNumber:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([WaveNoteSDK.WaveNoteLocalAudio]?, WaveNoteSDK.WaveNoteError?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "([WaveNoteSDK.WaveNoteLocalAudio]?, WaveNoteSDK.WaveNoteError?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "[WaveNoteSDK.WaveNoteLocalAudio]?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[WaveNoteSDK.WaveNoteLocalAudio]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "WaveNoteLocalAudio",
+                                "printedName": "WaveNoteSDK.WaveNoteLocalAudio",
+                                "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteLocalAudio"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "WaveNoteSDK.WaveNoteError?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "WaveNoteError",
+                            "printedName": "WaveNoteSDK.WaveNoteError",
+                            "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteError"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@WaveNoteSDK@objc(cs)WaveNoteFiles(im)listLocalAudioWithSerialNumber:completion:",
+            "mangledName": "$s11WaveNoteSDK0aB5FilesC14listLocalAudio12serialNumber10completionySSSg_ySayAA0abfG0CGSg_AA0aB5ErrorCSgtctF",
+            "moduleName": "WaveNoteSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "deleteLocalAudio",
             "printedName": "deleteLocalAudio(serialNumber:mode:fileName:completion:)",
             "children": [
@@ -10784,6 +10956,13 @@
         "kind": "Import",
         "name": "CryptoKit",
         "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "WaveNoteSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Darwin",
+        "printedName": "Darwin",
         "declKind": "Import",
         "moduleName": "WaveNoteSDK"
       },
@@ -23603,14 +23782,14 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 21108,
+      "offset": 21785,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Features.swift",
       "kind": "BooleanLiteral",
-      "offset": 21516,
+      "offset": 22193,
       "length": 5,
       "value": "false"
     },
@@ -24618,175 +24797,189 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 4844,
+      "offset": 303,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 4991,
+      "offset": 5167,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5314,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5025,
+      "offset": 5348,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5189,
+      "offset": 5512,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5823,
+      "offset": 6209,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5857,
+      "offset": 6243,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5916,
+      "offset": 6302,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 7889,
+      "offset": 8366,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 8964,
+      "offset": 9441,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 9017,
+      "offset": 9494,
       "length": 5,
       "value": "1260"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 9071,
+      "offset": 9548,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 9076,
+      "offset": 9553,
       "length": 5,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 9604,
+      "offset": 10081,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 9616,
+      "offset": 10093,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 16349,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 31811,
+      "offset": 36716,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32749,
+      "offset": 37654,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32753,
+      "offset": 37658,
       "length": 3,
       "value": "256"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32808,
+      "offset": 37713,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32828,
+      "offset": 37733,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32832,
+      "offset": 37737,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32848,
+      "offset": 37753,
       "length": 10,
       "value": "0x80000000"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32862,
+      "offset": 37767,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32873,
+      "offset": 37778,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32885,
+      "offset": 37790,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/AudioStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 32890,
+      "offset": 37795,
       "length": 10,
       "value": "0x04c11db7"
     },
@@ -26760,98 +26953,98 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 20083,
+      "offset": 21096,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 20139,
+      "offset": 21152,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 20174,
+      "offset": 21187,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 20265,
+      "offset": 21278,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 20306,
+      "offset": 21319,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 20374,
+      "offset": 21387,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "Array",
-      "offset": 20436,
+      "offset": 21449,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 20968,
+      "offset": 21981,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 29410,
+      "offset": 30423,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 65167,
+      "offset": 66180,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 65203,
+      "offset": 66216,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 65239,
+      "offset": 66252,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 65933,
+      "offset": 66946,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 65964,
+      "offset": 66977,
       "length": 5,
       "value": "false"
     },

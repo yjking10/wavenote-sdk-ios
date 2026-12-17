@@ -32,6 +32,8 @@ Wi-Fi 快传还需要在 Signing & Capabilities 中启用 **Hotspot Configuratio
 
 ## Audio Engine：本地音频处理
 
+首页的「本地下载」在 SDK 配置后即可离线查看当前用户的已完成托管录音，按完成时间倒序显示文件名、设备、模式、音频大小和时长。解绑后仍可查询。左滑删除，仅影响本机托管音频及其断点。
+
 Demo 已引入 `WaveNoteAudioEngine.xcframework`，用于处理 `downloadToStorage` 返回的已完成本地音频。它与设备传输解耦，不能播放正在下载、已取消或不完整的文件。
 
 核心能力包括：

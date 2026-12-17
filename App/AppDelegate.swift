@@ -61,7 +61,8 @@ final class HomeController: UITableViewController {
             navigationItem.titleView = button
         } else {
             navigationItem.titleView = nil
-            if navigationController?.topViewController !== self && !(navigationController?.topViewController is BluetoothFirmwareController) {
+            if navigationController?.topViewController !== self && !(navigationController?.topViewController is BluetoothFirmwareController)
+                && !(navigationController?.topViewController is LocalDownloadsController) {
                 navigationController?.dismiss(animated: false)
                 navigationController?.popToRootViewController(animated: false)
             }
@@ -85,13 +86,14 @@ final class HomeController: UITableViewController {
         } else { navigationController?.pushViewController(BluetoothFirmwareController(model: model), animated: true) }
     }
     private var connectionRows: Int { model.flow.ready ? (model.bleInvestigationAvailable ? 7 : 6) : 3 }
+    private var localDownloadsRow: Int { connectionRows + (model.firmware.hasSession ? 1 : 0) }
     override func numberOfSections(in tableView: UITableView) -> Int { model.flow.ready || model.flow.showsNearby ? 2 : 1 }
     override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? { section == 0 ? "连接设备" : !model.flow.ready ? "附近设备" : model.library.isRecording ? "当前录音" : "录音文件" }
     override func tableView(_ tableView: UITableView, titleForFooterInSection section: Int) -> String? {
         if section == 1 && model.flow.ready { return model.player.message.isEmpty ? "音频仅保存在本机。左滑已完成文件可删除本地音频。" : model.player.message }
         return section == 0 ? "演示身份：本地模拟。绑定记录仅在本机保存，两端不共享。" : "选择设备后绑定并连接；已绑定设备直接连接。"
     }
-    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { section == 0 ? connectionRows + (model.firmware.hasSession ? 1 : 0) : !model.flow.ready ? max(1, model.devices.count) : model.library.isRecording ? 1 : 1 + model.library.rows.count }
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { section == 0 ? localDownloadsRow + 1 : !model.flow.ready ? max(1, model.devices.count) : model.library.isRecording ? 1 : 1 + model.library.rows.count }
     override func tableView(_ tableView: UITableView, cellForRowAt path: IndexPath) -> UITableViewCell {
         let cell = UITableViewCell(style: .subtitle, reuseIdentifier: nil)
         cell.textLabel?.numberOfLines = 0; cell.detailTextLabel?.numberOfLines = 0
@@ -126,6 +128,11 @@ final class HomeController: UITableViewController {
                 }
             }
         } else if path.section == 0 {
+            if path.row == localDownloadsRow {
+                cell.textLabel?.text = "本地下载"
+                cell.accessoryType = .disclosureIndicator
+                return cell
+            }
             if path.row == connectionRows, model.firmware.hasSession {
                 cell.textLabel?.text = "蓝牙固件升级"; cell.detailTextLabel?.text = model.firmware.flow.title
                 cell.accessoryType = .disclosureIndicator; cell.accessibilityIdentifier = "otaStatus"
@@ -184,6 +191,10 @@ final class HomeController: UITableViewController {
             if model.library.isRecording { navigationController?.pushViewController(RecordingDetailController(model: model), animated: true) }
             else if path.row == 0 { if model.library.busy { model.library.stop() } else { model.syncFiles() } }
         } else if path.section == 0 {
+            if path.row == localDownloadsRow {
+                navigationController?.pushViewController(LocalDownloadsController(files: model.sdk.files), animated: true)
+                return
+            }
             if path.row == connectionRows, model.firmware.hasSession { showFirmware(); return }
             if path.row == 0 { model.scan() }
             if path.row == 1 && model.sdk.bluetoothState == .unauthorized, let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
@@ -205,6 +216,68 @@ final class HomeController: UITableViewController {
             }
         }
         return UISwipeActionsConfiguration(actions: [action])
+    }
+}
+
+private final class LocalDownloadsController: UITableViewController {
+    private let files: WaveNoteFiles
+    private var items: [WaveNoteLocalAudio] = []
+    private var status = "正在读取…"
+
+    init(files: WaveNoteFiles) { self.files = files; super.init(style: .insetGrouped) }
+    required init?(coder: NSCoder) { fatalError() }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        title = "本地下载"
+        navigationItem.rightBarButtonItem = UIBarButtonItem(title: "刷新", style: .plain, target: self, action: #selector(refresh))
+        refresh()
+    }
+
+    @objc private func refresh() {
+        navigationItem.rightBarButtonItem?.isEnabled = false
+        items = []; status = "正在读取…"; tableView.reloadData()
+        files.listLocalAudio { [weak self] items, error in
+            guard let self else { return }
+            self.items = items ?? []
+            self.status = error.map { "读取失败 · \($0.code) · \($0.operation)" } ?? "暂无已下载录音"
+            self.navigationItem.rightBarButtonItem?.isEnabled = true
+            self.tableView.reloadData()
+        }
+    }
+
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { max(1, items.count) }
+    override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        let cell = UITableViewCell(style: .subtitle, reuseIdentifier: nil)
+        cell.selectionStyle = .none
+        guard !items.isEmpty else { cell.textLabel?.text = status; return cell }
+        let audio = items[indexPath.row]
+        let mode = audio.mode == .note ? "Note" : "Call"
+        let size = ByteCountFormatter.string(fromByteCount: audio.oggBytes, countStyle: .file)
+        let duration = DemoNativePlayer.timeText(milliseconds: Int64(audio.duration * 1_000))
+        cell.textLabel?.text = audio.fileName
+        cell.detailTextLabel?.numberOfLines = 0
+        cell.detailTextLabel?.text = "\(audio.serialNumber) · \(mode) · \(size) · \(duration)\n\(audio.completedAt.formatted())"
+        return cell
+    }
+
+    override func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
+        guard indexPath.row < items.count else { return nil }
+        let audio = items[indexPath.row]
+        let action = UIContextualAction(style: .destructive, title: "删除本地音频") { [weak self] _, _, complete in
+            guard let self else { complete(false); return }
+            self.files.deleteLocalAudio(serialNumber: audio.serialNumber, mode: audio.mode, fileName: audio.fileName) { error in
+                complete(error == nil)
+                if let error {
+                    let alert = UIAlertController(title: "删除失败", message: "\(error.code) · \(error.operation)", preferredStyle: .alert)
+                    alert.addAction(UIAlertAction(title: "确定", style: .default))
+                    self.present(alert, animated: true)
+                } else { self.refresh() }
+            }
+        }
+        let config = UISwipeActionsConfiguration(actions: [action])
+        config.performsFirstActionWithFullSwipe = false
+        return config
     }
 }
 
