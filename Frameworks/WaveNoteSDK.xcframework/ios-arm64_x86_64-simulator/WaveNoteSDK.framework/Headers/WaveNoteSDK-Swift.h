@@ -538,7 +538,7 @@ SWIFT_CLASS("_TtC11WaveNoteSDK22WaveNoteDeviceSettings")
 /// \param completion 主线程回调一次；回读一致时为 nil，否则返回错误。
 ///
 - (void)setAutoPowerOffWithMinutes:(NSInteger)minutes completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
-/// 设置单个录音文件的最长时长，单位为小时，范围为 1…5，设备默认为 5 小时。
+/// 设置单个录音文件的最长时长，单位为小时，范围为 1…5，设备默认为 5 小时；要求固件 >= 3.2.0.3。
 /// 达到上限后设备创建新文件并继续录音。设备确认后在主线程完成回调。
 - (void)setMaximumRecordingDurationWithHours:(NSInteger)hours completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
 /// 设置 USB 功能开关，并回读硬件信息中的开关状态。
@@ -619,6 +619,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) BOOL supportsSecureC
 /// 将继承的 NSError.code 映射为 SDK 错误枚举。
 @property (nonatomic, readonly) enum WaveNoteErrorCode errorCode;
 @property (nonatomic, readonly, copy) NSString * _Nonnull operation;
+/// 稳定的细分原因；未识别时为 unspecified。
+@property (nonatomic, readonly, copy) NSString * _Nonnull reason;
 /// 创建带操作标识的错误，可用于身份适配器向 SDK 返回平台失败。
 /// \param errorCode 供业务判断的稳定错误码。
 ///
@@ -676,7 +678,7 @@ typedef SWIFT_ENUM(NSInteger, WaveNoteErrorCode, open) {
   WaveNoteErrorCodeCommandTimedOut = 1102,
 /// 设备响应无效：帧头、校验和、JSON 或必需字段不合法、SN 不匹配，或控制命令被拒绝。
   WaveNoteErrorCodeInvalidDeviceResponse = 1103,
-/// 请求的功能不受支持；当前 Alpha 内部尚无主动产生此错误的功能入口。
+/// 请求的功能不受支持，或固件版本无法确认支持该功能。
   WaveNoteErrorCodeUnsupportedFeature = 1104,
 /// 命令无法提交，例如队列已满、编码失败、传输暂不可写或帧长超过系统单次写入上限。
   WaveNoteErrorCodeOperationBlocked = 1106,
@@ -2048,7 +2050,7 @@ SWIFT_CLASS("_TtC11WaveNoteSDK22WaveNoteDeviceSettings")
 /// \param completion 主线程回调一次；回读一致时为 nil，否则返回错误。
 ///
 - (void)setAutoPowerOffWithMinutes:(NSInteger)minutes completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
-/// 设置单个录音文件的最长时长，单位为小时，范围为 1…5，设备默认为 5 小时。
+/// 设置单个录音文件的最长时长，单位为小时，范围为 1…5，设备默认为 5 小时；要求固件 >= 3.2.0.3。
 /// 达到上限后设备创建新文件并继续录音。设备确认后在主线程完成回调。
 - (void)setMaximumRecordingDurationWithHours:(NSInteger)hours completion:(void (^ _Nonnull)(WaveNoteError * _Nullable))completion;
 /// 设置 USB 功能开关，并回读硬件信息中的开关状态。
@@ -2129,6 +2131,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) BOOL supportsSecureC
 /// 将继承的 NSError.code 映射为 SDK 错误枚举。
 @property (nonatomic, readonly) enum WaveNoteErrorCode errorCode;
 @property (nonatomic, readonly, copy) NSString * _Nonnull operation;
+/// 稳定的细分原因；未识别时为 unspecified。
+@property (nonatomic, readonly, copy) NSString * _Nonnull reason;
 /// 创建带操作标识的错误，可用于身份适配器向 SDK 返回平台失败。
 /// \param errorCode 供业务判断的稳定错误码。
 ///
@@ -2186,7 +2190,7 @@ typedef SWIFT_ENUM(NSInteger, WaveNoteErrorCode, open) {
   WaveNoteErrorCodeCommandTimedOut = 1102,
 /// 设备响应无效：帧头、校验和、JSON 或必需字段不合法、SN 不匹配，或控制命令被拒绝。
   WaveNoteErrorCodeInvalidDeviceResponse = 1103,
-/// 请求的功能不受支持；当前 Alpha 内部尚无主动产生此错误的功能入口。
+/// 请求的功能不受支持，或固件版本无法确认支持该功能。
   WaveNoteErrorCodeUnsupportedFeature = 1104,
 /// 命令无法提交，例如队列已满、编码失败、传输暂不可写或帧长超过系统单次写入上限。
   WaveNoteErrorCodeOperationBlocked = 1106,

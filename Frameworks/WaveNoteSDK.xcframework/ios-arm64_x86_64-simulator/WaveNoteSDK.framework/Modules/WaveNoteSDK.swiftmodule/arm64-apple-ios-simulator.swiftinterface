@@ -414,6 +414,9 @@ import _SwiftConcurrencyShims
     @objc get
   }
   @objc final public let operation: Swift::String
+  @objc final public var reason: Swift::String {
+    get
+  }
   @objc public init(_ errorCode: WaveNoteSDK::WaveNoteErrorCode, operation: Swift::String, message: Swift::String)
   @objc required dynamic public init?(coder: Foundation::NSCoder)
   @objc override final public func encode(with coder: Foundation::NSCoder)
