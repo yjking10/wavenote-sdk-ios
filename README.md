@@ -126,7 +126,7 @@ final class LocalAudioController {
 
 此配置仅用于本地运行 Demo 和开发设备联调，**不得用于生产应用**。请勿提交真实私钥或把它们写入日志。
 
-1. 复制示例文件为本地配置文件：
+1. 在包含 `WaveNoteDemo.xcodeproj` 的 Demo 目录中复制示例文件：
 
    ```bash
    cp App/Config/Secrets.example.plist App/Config/Secrets.plist
@@ -277,11 +277,11 @@ func stopRecording(_ sdk: WaveNoteSDK) {
 
 调用录音控制前先检查 `sdk.recording.snapshot.state`：仅 `.stopped` 状态可开始，`.recording` 或 `.paused` 状态可停止。可设置 `sdk.recording.delegate` 接收状态更新；Delegate 同样需要由宿主强持有。
 
-Demo 还演示了 `setMicrophoneGain`、`setVibrationGain`、`setAutoPowerOff`、`setUSBEnabled` 和设备文件 Log 开关。设置页查询 110 后显示状态，调用 `sdk.maintenance.setDeviceLogEnabled` 发送 222 并回读确认；未知状态时禁用开关。设备文件 Log 与 SDK 的 `openLog` 独立。这些设置均应在设备空闲时调用，并在 Completion 返回成功后更新界面。
+Demo 还演示了 `setMicrophoneGain`、`setVibrationGain`、`setAutoPowerOff`、`setUSBEnabled` 和设备文件 Log 开关。设置页显示查询结果，设备文件 Log 状态未知时禁用开关，状态已知时可调用 `sdk.maintenance.setDeviceLogEnabled`。设备文件 Log 与 SDK 的 `openLog` 独立。这些设置均应在设备空闲时调用，并在 Completion 返回成功后更新界面。
 
 ## 文件同步与本地音频
 
-文件区的 Wi-Fi 快传入口允许在 BLE 同步过程中点击。Demo 会先停止当前下载并保留断点，再通过 `startFastTransfer` 建立热点/TCP，并以 Wi-Fi 从断点继续；结束后调用 `stopFastTransfer` 并等待蓝牙恢复。热点选择最多等待120秒；用户接受系统弹框但热点尚未就绪时，SDK 保留已批准配置并每1秒串行重试，不使用固定预热。用户未确认或主动拒绝时，Demo 不显示错误，等待设备自动关闭热点并恢复蓝牙后继续断点同步。BLE 恢复最多等待60秒，连接失败、蓝牙关闭或超时会结束本轮同步并提示重新扫描；完整建连期限、权限、前台限制或TCP连接等真实故障仍正常提示。
+文件区的 Wi-Fi 快传入口允许在 BLE 同步过程中点击。Demo 会先停止当前下载并保留断点，再通过 `startFastTransfer` 建立热点/TCP，并以 Wi-Fi 从断点继续；结束后调用 `stopFastTransfer` 并等待蓝牙恢复。热点选择最多等待120秒。用户未确认或主动拒绝时，Demo 不显示错误，等待设备自动关闭热点并恢复蓝牙后继续断点同步。BLE 恢复最多等待60秒，连接失败、蓝牙关闭或超时会结束本轮同步并提示重新扫描；完整建连期限、权限、前台限制或TCP连接等真实故障仍正常提示。
 
 设备空闲且连接已就绪后，可按录音模式查询文件。`count` 返回数量，`page` 按页返回文件；使用列表结果创建或直接使用 `WaveNoteFile` 下载。托管下载 `downloadToStorage` 由 SDK 管理当前用户的本地音频，Completion 成功时返回 `WaveNoteLocalAudio`。
 
@@ -391,7 +391,7 @@ Provider 可参考 [HTTPIdentityProvider.swift](App/HTTPIdentityProvider.swift) 
 
 设备设置 → 蓝牙固件升级 → 选择固件文件 → 开始升级。完整页面代码见 [BluetoothFirmwareController.swift](App/BluetoothFirmwareController.swift)。
 
-公开 OTA 入口为 `sdk.bluetoothFirmwareUpdate`，用于杰理蓝牙固件。原生依赖已内置，无需 Flutter 或单独接管杰理连接；开始时复用当前已就绪的 BLE 连接，SDK 处理升级期间的必要断开和回连。乐鑫 OTA 仅内部保留实现，暂不提供公共入口。
+通过 `sdk.bluetoothFirmwareUpdate` 升级杰理蓝牙固件。升级从已就绪的 BLE 连接开始，SDK 处理升级所需的断开和回连。
 
 ### Demo 页面操作
 
@@ -521,7 +521,7 @@ OTA timing end operation=<同一UUID> result=completed elapsedMs=43210 code=0
 
 | 数值 | `WaveNoteOTAState` | 含义与 UI 处理 |
 | --- | --- | --- |
-| 0 | `.preparing` | 准备、认证或 Loader 准备，显示准备状态 |
+| 0 | `.preparing` | 正在准备升级，显示准备状态 |
 | 1 | `.upgrading` | 正在传输或执行固件升级，显示进度及 `canCancel` |
 | 2 | `.reconnecting` | SDK 正在处理升级所需回连，等待状态推进 |
 | 3 | `.rebooting` | 原生明确进入重启阶段时报告，等待结果 |
@@ -549,6 +549,6 @@ OTA timing end operation=<同一UUID> result=completed elapsedMs=43210 code=0
 | 1308 | `.otaDeviceStateUnavailable` | 状态查询失败、录音状态未知或 USB 明确上报无效值 | 重新连接并确认设备状态后再由用户重试 |
 | 1309 | `.otaPowerInsufficient` | 设备或原生 SDK 明确报告电量/电压不足 | 先充电，再由用户重新发起 |
 
-新 BLE 会话就绪且没有收到 USB 上报时，默认 USB 未连接；有效 `116` 通知或 `102.usb_connect` 更新本会话状态，`usb_state` 只表示功能开关。仅未收到 USB 上报不会触发 1308，录音状态仍须确认停止；状态查询超时会关闭不确定会话。SDK 不盲目重发超时指令，也不自行设定低电量百分比阈值。单纯充电、开启边录边传选项但没有活动流，不单独禁止 OTA。
+升级前确认录音已停止、USB 已断开，并等待文件传输或实时音频结束。若设备状态无法确认，按 1308 的处理方式操作。
 
 连接、权限、本地文件、取消及升级阶段失败仍沿用 SDK 的其他错误码。固件正确性、真实刷写、回连、取消及成功后的业务连接恢复须在指定真机单独验收；文档示例和编译通过不代表真机 OTA 已通过。
