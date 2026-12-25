@@ -213,10 +213,16 @@ private enum DemoRSA {
             }
         }
     }
-    func refresh() {
+    func refresh(includePower: Bool = true) {
+        var items: [WaveNoteSetting] = [.hardware]
+        if includePower { items += [.battery, .charging] }
+        items += [.storage, .recording, .microphoneGain, .vibrationGain, .autoPowerOff, .deviceLog]
+        readSettings(items)
+    }
+
+    func readSettings(_ items: [WaveNoteSetting]) {
         guard let token = flow.beginSetting() else { return }
         status = "正在读取设备设置…"; changed?()
-        let items: [WaveNoteSetting] = [.hardware, .battery, .charging, .storage, .recording, .microphoneGain, .vibrationGain, .autoPowerOff, .deviceLog]
         DemoReadSequence.run(items, active: { self.flow.accepts(token) && self.flow.ready }, query: { item, done in
             self.sdk.deviceSettings.query(item) { [weak self] value, error in
                 guard let self, self.flow.accepts(token), self.flow.ready else { return }

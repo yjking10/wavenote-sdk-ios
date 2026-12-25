@@ -597,14 +597,19 @@ private final class DemoWaveformView: UIView {
 }
 
 final class SettingsController: UITableViewController {
-    struct Row { let title: String; let value: String; var action: (() -> Void)? = nil }
+    struct Row {
+        let title: String
+        let value: String
+        var action: (() -> Void)? = nil
+        var showsBatteryActions = false
+    }
     let model: DemoController
     init(model: DemoController) { self.model = model; super.init(style: .insetGrouped) }
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
     override func viewDidLoad() {
         super.viewDidLoad(); title = "设备设置"
         navigationItem.rightBarButtonItem = UIBarButtonItem(title: "刷新", style: .plain, target: self, action: #selector(refresh))
-        model.refresh()
+        model.refresh(includePower: false)
     }
     @objc private func refresh() { model.refresh() }
     private func value(_ number: NSNumber?) -> String { number?.stringValue ?? "未知" }
@@ -612,6 +617,8 @@ final class SettingsController: UITableViewController {
     private var groups: [(String, [Row])] {
         let s = model.snapshot
         let mode = model.mode == 1 ? "Note 模式" : model.mode == 2 ? "Call 模式" : "未知"
+        let battery = s?.batteryLevel.map { "\($0)%" } ?? "未知"
+        let charging = s?.charging == 1 ? "充电中" : s?.charging == 0 ? "未充电" : "未知"
         let disk: String
         if let used = s?.storageUsed?.doubleValue, let total = s?.storageTotal?.doubleValue, total > 0 {
             disk = "\(value(s?.storageUsed)) / \(value(s?.storageTotal))（\(Int(used / total * 100))%）"
@@ -620,7 +627,8 @@ final class SettingsController: UITableViewController {
             ("通用", [Row(title: "设备名称", value: s?.deviceName ?? model.sdk.connectedDevice?.name ?? "未知"),
                       Row(title: "SN", value: model.sdk.connectedDevice?.serialNumber ?? "未知"),
                       Row(title: "模式", value: mode, action: { self.info("录音模式", "当前：\(mode)\n\nNote 模式用于现场录音；Call 模式用于通话录音。请使用设备物理开关切换，页面随设备状态更新。") }),
-                      Row(title: "电量", value: s?.batteryLevel.map { "\($0)%" } ?? "未知", action: { self.info("电量", "电量：\(self.value(s?.batteryLevel))\n充电状态：\(s?.charging == 1 ? "充电中" : s?.charging == 0 ? "未充电" : "未知")\n\n电量较低时请及时充电。") }),
+                      Row(title: "电量", value: "\(battery) · \(charging)", action: { self.info("电量", "电量：\(battery)\n充电状态：\(charging)\n\n电量较低时请及时充电。") }),
+                      Row(title: "", value: "", showsBatteryActions: true),
                       Row(title: "存储", value: disk, action: { self.info("设备存储", "已用 / 总量：\(disk)\n\n容量保留设备原始单位。此页面仅查看使用情况，不清空设备内容。") }),
                       Row(title: "固件版本", value: s?.firmwareVersion ?? "未知"),
                       Row(title: "蓝牙固件升级", value: "本地固件", action: { (self.navigationController?.viewControllers.first as? HomeController)?.showFirmware() }),
@@ -646,6 +654,7 @@ final class SettingsController: UITableViewController {
     override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { groups[section].1.count }
     override func tableView(_ tableView: UITableView, cellForRowAt path: IndexPath) -> UITableViewCell {
         let row = groups[path.section].1[path.row]
+        if row.showsBatteryActions { return batteryActionsCell() }
         let cell = UITableViewCell(style: .subtitle, reuseIdentifier: nil)
         cell.textLabel?.text = row.title; cell.detailTextLabel?.text = row.value; cell.detailTextLabel?.numberOfLines = 0
         cell.textLabel?.font = .preferredFont(forTextStyle: .body); cell.detailTextLabel?.font = .preferredFont(forTextStyle: .subheadline)
@@ -665,6 +674,35 @@ final class SettingsController: UITableViewController {
             }
             cell.accessoryView = toggle
         }
+        return cell
+    }
+    private func batteryActionsCell() -> UITableViewCell {
+        let cell = UITableViewCell()
+        cell.selectionStyle = .none
+        let buttons = UIStackView()
+        buttons.axis = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? .vertical : .horizontal
+        buttons.distribution = .fillEqually
+        buttons.spacing = 8
+        let actions: [(String, WaveNoteSetting)] = [("获取充电状态", .charging), ("获取电量", .battery)]
+        for (title, setting) in actions {
+            var configuration = UIButton.Configuration.tinted()
+            configuration.title = title
+            let button = UIButton(configuration: configuration, primaryAction: UIAction { [weak self] _ in
+                self?.model.readSettings([setting])
+            })
+            button.isEnabled = model.flow.ready && !model.flow.busy
+            button.heightAnchor.constraint(greaterThanOrEqualToConstant: 44).isActive = true
+            buttons.addArrangedSubview(button)
+        }
+        buttons.translatesAutoresizingMaskIntoConstraints = false
+        cell.contentView.addSubview(buttons)
+        let margins = cell.contentView.layoutMarginsGuide
+        NSLayoutConstraint.activate([
+            buttons.leadingAnchor.constraint(equalTo: margins.leadingAnchor),
+            buttons.trailingAnchor.constraint(equalTo: margins.trailingAnchor),
+            buttons.topAnchor.constraint(equalTo: margins.topAnchor),
+            buttons.bottomAnchor.constraint(equalTo: margins.bottomAnchor)
+        ])
         return cell
     }
     override func tableView(_ tableView: UITableView, didSelectRowAt path: IndexPath) {
