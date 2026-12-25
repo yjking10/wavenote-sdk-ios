@@ -23932,189 +23932,224 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "BooleanLiteral",
-      "offset": 785,
+      "offset": 880,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "Array",
-      "offset": 933,
+      "offset": 1028,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "BooleanLiteral",
-      "offset": 1039,
+      "offset": 1134,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "BooleanLiteral",
-      "offset": 1137,
+      "offset": 1283,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "IntegerLiteral",
-      "offset": 1396,
+      "offset": 1542,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "BooleanLiteral",
-      "offset": 2124,
+      "offset": 2270,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4164,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
+      "kind": "Dictionary",
+      "offset": 4915,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
+      "kind": "Dictionary",
+      "offset": 5363,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9735,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/CommandScheduler.swift",
       "kind": "StringLiteral",
-      "offset": 7579,
+      "offset": 10458,
       "length": 9,
       "value": "\"command\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "Dictionary",
-      "offset": 1274,
+      "offset": 1349,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 1291,
+      "offset": 1366,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 5290,
+      "offset": 2958,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5594,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 5750,
+      "offset": 6054,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 5776,
+      "offset": 6080,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 5811,
+      "offset": 6115,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 5846,
+      "offset": 6150,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 5881,
+      "offset": 6185,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 5983,
+      "offset": 6287,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 6162,
+      "offset": 6466,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 6228,
+      "offset": 6532,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 6288,
+      "offset": 6592,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 6405,
+      "offset": 6709,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 6501,
+      "offset": 6805,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "StringLiteral",
-      "offset": 6977,
+      "offset": 7281,
       "length": 22,
       "value": "\"com.wavenote.sdk.ble\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7142,
+      "offset": 7446,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "IntegerLiteral",
-      "offset": 7179,
+      "offset": 7483,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 14432,
+      "offset": 14807,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "Dictionary",
-      "offset": 27477,
+      "offset": 28073,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ConnectionEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 35013,
+      "offset": 35609,
       "length": 5,
       "value": "false"
     },
@@ -24155,50 +24190,64 @@
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
+      "kind": "Dictionary",
+      "offset": 2269,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2351,
+      "length": 9,
+      "value": "1000000"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 13265,
+      "offset": 14586,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 13290,
+      "offset": 14611,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 13314,
+      "offset": 14635,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "StringLiteral",
-      "offset": 18798,
+      "offset": 20242,
       "length": 19,
       "value": "\"operationDeadline\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "Dictionary",
-      "offset": 19220,
+      "offset": 20664,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 19247,
+      "offset": 20691,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureEngine.swift",
       "kind": "BooleanLiteral",
-      "offset": 19266,
+      "offset": 20710,
       "length": 5,
       "value": "false"
     },
@@ -24513,147 +24562,154 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 13792,
+      "offset": 14223,
       "length": 3,
       "value": "140"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 13844,
+      "offset": 14275,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 13895,
+      "offset": 14326,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 13947,
+      "offset": 14378,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 13999,
+      "offset": 14430,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 14043,
+      "offset": 14474,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 14078,
+      "offset": 14509,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 15263,
+      "offset": 15788,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "BooleanLiteral",
-      "offset": 15298,
+      "offset": 15823,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 15491,
+      "offset": 16016,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 15522,
+      "offset": 16047,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "BooleanLiteral",
-      "offset": 15553,
+      "offset": 16078,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "StringLiteral",
-      "offset": 15588,
+      "offset": 16113,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "StringLiteral",
-      "offset": 15620,
+      "offset": 16145,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 16062,
+      "offset": 16587,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 16109,
+      "offset": 16634,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 16156,
+      "offset": 16681,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 16208,
+      "offset": 16733,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "IntegerLiteral",
-      "offset": 16254,
+      "offset": 16779,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "BooleanLiteral",
-      "offset": 22793,
+      "offset": 23318,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
+      "kind": "BooleanLiteral",
+      "offset": 28648,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/FeatureWiFi.swift",
       "kind": "StringLiteral",
-      "offset": 32321,
+      "offset": 35223,
       "length": 25,
       "value": "\"downloadStopUnconfirmed\""
     },
@@ -25241,1029 +25297,1239 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1072,
+      "offset": 981,
+      "length": 16,
+      "value": "\"command_queued\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1013,
+      "length": 14,
+      "value": "\"command_sent\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1060,
+      "length": 24,
+      "value": "\"transport_write_result\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1104,
+      "length": 18,
+      "value": "\"command_response\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1145,
+      "length": 21,
+      "value": "\"device_notification\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1275,
       "length": 11,
       "value": "\"file_mode\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1097,
+      "offset": 1300,
       "length": 12,
       "value": "\"page_index\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1123,
+      "offset": 1326,
       "length": 12,
       "value": "\"elapsed_ms\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1147,
+      "offset": 1350,
       "length": 10,
       "value": "\"delay_ms\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1395,
+      "length": 13,
+      "value": "\"wire_opcode\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1442,
+      "length": 10,
+      "value": "\"queue_ms\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1467,
+      "length": 13,
+      "value": "\"frame_bytes\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1509,
+      "length": 19,
+      "value": "\"response_expected\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1547,
+      "length": 17,
+      "value": "\"write_completed\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1585,
+      "length": 19,
+      "value": "\"response_received\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1629,
+      "length": 15,
+      "value": "\"device_status\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1663,
+      "length": 17,
+      "value": "\"recording_state\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1696,
+      "length": 14,
+      "value": "\"command_sent\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1728,
+      "length": 16,
+      "value": "\"request_offset\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1770,
+      "length": 16,
+      "value": "\"request_length\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1806,
+      "length": 19,
+      "value": "\"system_error_code\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1841,
+      "length": 14,
+      "value": "\"request_mode\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1885,
+      "length": 21,
+      "value": "\"response_elapsed_ms\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1938,
+      "length": 13,
+      "value": "\"api_variant\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 1969,
+      "length": 16,
+      "value": "\"response_value\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "StringLiteral",
+      "offset": 2010,
+      "length": 24,
+      "value": "\"response_payload_bytes\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
+      "kind": "Dictionary",
+      "offset": 2290,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 1321,
+      "offset": 4082,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1410,
+      "offset": 4171,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1414,
+      "offset": 4175,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1619,
+      "offset": 4417,
       "length": 6,
       "value": "\".vrc\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1651,
+      "offset": 4449,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 1657,
+      "offset": 4455,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1722,
+      "offset": 4520,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1732,
+      "offset": 4530,
       "length": 5,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1781,
+      "offset": 4579,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1803,
+      "offset": 4601,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1836,
+      "offset": 4634,
       "length": 2,
       "value": "48"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1841,
+      "offset": 4639,
       "length": 2,
       "value": "57"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1895,
+      "offset": 4693,
       "length": 11,
       "value": "946684800"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 1909,
+      "offset": 4707,
       "length": 13,
       "value": "4102444800"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 1942,
+      "offset": 4740,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 2306,
+      "offset": 5104,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 2332,
+      "offset": 5130,
       "length": 21,
       "value": "\"WaveNoteDiagnostics\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 2435,
+      "offset": 5233,
       "length": 28,
       "value": "\"WaveNoteDiagnosticsExports\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3105,
+      "offset": 5938,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 3194,
+      "offset": 6027,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "Array",
-      "offset": 3235,
+      "offset": 6068,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 3266,
+      "offset": 6099,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3298,
+      "offset": 6131,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 3361,
+      "offset": 6194,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3397,
+      "offset": 6230,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3758,
+      "offset": 6591,
       "length": 3,
       "value": "512"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3764,
+      "offset": 6597,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3796,
+      "offset": 6629,
       "length": 1,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "IntegerLiteral",
-      "offset": 3800,
+      "offset": 6633,
       "length": 5,
       "value": "86400"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "StringLiteral",
-      "offset": 3890,
+      "offset": 6723,
       "length": 25,
       "value": "\"cn.wavenote.diagnostics\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 7503,
+      "offset": 10336,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "Dictionary",
-      "offset": 8547,
+      "offset": 11778,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 11094,
+      "offset": 14389,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/ProductionDiagnostics.swift",
       "kind": "BooleanLiteral",
-      "offset": 16341,
+      "offset": 19636,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 295,
+      "offset": 202,
+      "length": 13,
+      "value": "\"apple_posix\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 235,
+      "length": 11,
+      "value": "\"apple_dns\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 266,
+      "length": 11,
+      "value": "\"apple_tls\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 767,
+      "length": 26,
+      "value": "\"explicit_resume_required\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 830,
+      "length": 24,
+      "value": "\"feature_requires_ready\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 891,
       "length": 24,
       "value": "\"gatt_connection_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 358,
+      "offset": 954,
       "length": 26,
       "value": "\"service_discovery_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 430,
+      "offset": 1026,
       "length": 33,
       "value": "\"characteristic_discovery_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 510,
+      "offset": 1106,
       "length": 34,
       "value": "\"notification_subscription_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 589,
+      "offset": 1185,
       "length": 32,
       "value": "\"authentication_session_invalid\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 660,
+      "offset": 1256,
       "length": 25,
       "value": "\"authentication_rejected\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 727,
+      "offset": 1323,
       "length": 29,
       "value": "\"bluetooth_permission_denied\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 793,
+      "offset": 1389,
       "length": 24,
       "value": "\"tcp_connection_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 858,
+      "offset": 1454,
       "length": 28,
       "value": "\"write_backpressure_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 923,
+      "offset": 1519,
       "length": 24,
       "value": "\"write_callback_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 985,
+      "offset": 1581,
       "length": 25,
       "value": "\"device_response_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1043,
+      "offset": 1639,
       "length": 20,
       "value": "\"command_queue_full\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1101,
+      "offset": 1697,
       "length": 25,
       "value": "\"command_encoding_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1162,
+      "offset": 1758,
       "length": 23,
       "value": "\"write_length_exceeded\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1216,
+      "offset": 1812,
       "length": 18,
       "value": "\"ble_write_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1271,
+      "offset": 1867,
       "length": 24,
       "value": "\"transport_write_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1336,
+      "offset": 1932,
       "length": 28,
       "value": "\"download_position_mismatch\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1396,
+      "offset": 1992,
       "length": 19,
       "value": "\"live_position_gap\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1453,
+      "offset": 2049,
       "length": 25,
       "value": "\"device_command_rejected\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1518,
+      "offset": 2114,
       "length": 27,
       "value": "\"setting_readback_mismatch\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1582,
+      "offset": 2178,
       "length": 24,
       "value": "\"invalid_response_value\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1646,
+      "offset": 2242,
       "length": 27,
       "value": "\"invalid_hardware_response\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1708,
+      "offset": 2304,
       "length": 22,
       "value": "\"audio_packet_invalid\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1767,
+      "offset": 2363,
       "length": 24,
       "value": "\"audio_channels_changed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1831,
+      "offset": 2427,
       "length": 28,
       "value": "\"resume_offset_exceeds_file\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1898,
+      "offset": 2494,
       "length": 27,
       "value": "\"wifi_frame_header_invalid\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 1966,
+      "offset": 2562,
       "length": 29,
       "value": "\"wifi_frame_checksum_invalid\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2033,
+      "offset": 2629,
       "length": 26,
       "value": "\"wifi_file_length_invalid\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2101,
+      "offset": 2697,
       "length": 30,
       "value": "\"download_start_file_mismatch\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2174,
+      "offset": 2770,
       "length": 30,
       "value": "\"connection_deadline_exceeded\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2245,
+      "offset": 2841,
       "length": 28,
       "value": "\"identity_deadline_exceeded\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2313,
+      "offset": 2909,
       "length": 27,
       "value": "\"identity_provider_missing\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2383,
+      "offset": 2979,
       "length": 31,
       "value": "\"credential_invalid_or_expired\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2457,
+      "offset": 3053,
       "length": 30,
       "value": "\"device_signature_unavailable\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2526,
+      "offset": 3122,
       "length": 27,
       "value": "\"user_key_pair_unavailable\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2590,
+      "offset": 3186,
       "length": 24,
       "value": "\"ownership_check_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2654,
+      "offset": 3250,
       "length": 27,
       "value": "\"download_stop_unconfirmed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2719,
+      "offset": 3315,
       "length": 25,
       "value": "\"file_write_backpressure\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2778,
+      "offset": 3374,
       "length": 21,
       "value": "\"audio_consumer_slow\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2831,
+      "offset": 3427,
       "length": 19,
       "value": "\"live_idle_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2889,
+      "offset": 3485,
       "length": 26,
       "value": "\"firmware_input_truncated\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 2958,
+      "offset": 3554,
       "length": 30,
       "value": "\"firmware_coverage_incomplete\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3026,
+      "offset": 3622,
       "length": 25,
       "value": "\"firmware_device_failure\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3086,
+      "offset": 3682,
       "length": 22,
       "value": "\"hotspot_join_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3146,
+      "offset": 3742,
       "length": 25,
       "value": "\"wifi_connection_timeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3207,
+      "offset": 3803,
       "length": 23,
       "value": "\"tcp_connection_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3259,
+      "offset": 3855,
       "length": 16,
       "value": "\"file_io_failed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 3315,
+      "offset": 3911,
       "length": 27,
       "value": "\"local_operation_cancelled\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
-      "offset": 3410,
+      "offset": 4006,
       "length": 3596,
       "value": "[(100, (\"query_recording_state\", \"查询录音状态\")), (101, (\"query_call_microphone\", \"查询通话麦克风状态\")), (102, (\"query_hardware_info\", \"查询设备硬件信息\")), (103, (\"query_battery_level\", \"查询电量\")), (104, (\"query_charging_state\", \"查询充电状态\")), (105, (\"query_microphone_gain\", \"查询麦克风增益\")), (106, (\"query_vibration_gain\", \"查询振动传感器增益\")), (107, (\"query_bitrate\", \"查询音频码率\")), (108, (\"query_audio_quality\", \"查询音频质量\")), (109, (\"query_live_streaming\", \"查询边录边传开关\")), (110, (\"query_device_log\", \"查询设备日志开关\")), (111, (\"query_serial_log\", \"查询串口日志开关\")), (112, (\"query_activation_state\", \"查询硬件激活状态\")), (113, (\"query_device_storage\", \"查询设备存储\")), (114, (\"query_auto_power_off\", \"查询自动关机时间\")), (115, (\"query_wifi_version\", \"查询 Wi-Fi 固件版本\")), (116, (\"query_usb_connection\", \"查询 USB 连接状态\")), (200, (\"start_recording\", \"开始录音\")), (201, (\"stop_recording\", \"停止录音\")), (202, (\"pause_recording\", \"暂停录音\")), (203, (\"resume_recording\", \"恢复录音\")), (204, (\"set_microphone_gain\", \"设置麦克风增益\")), (205, (\"set_vibration_gain\", \"设置振动传感器增益\")), (206, (\"set_auto_power_off\", \"设置自动关机时间\")), (207, (\"set_device_name\", \"设置设备名称\")), (208, (\"shutdown_device\", \"关闭设备\")), (212, (\"restore_settings\", \"恢复设备设置\")), (213, (\"set_hotspot_name\", \"设置热点名称\")), (214, (\"enable_usb_access\", \"开启 USB 访问\")), (215, (\"disable_usb_access\", \"关闭 USB 访问\")), (216, (\"synchronize_time\", \"同步设备时间\")), (217, (\"open_wifi_hotspot\", \"开启 Wi-Fi 热点\")), (218, (\"close_wifi_hotspot\", \"关闭 Wi-Fi 热点\")), (219, (\"set_bitrate\", \"设置音频码率\")), (220, (\"set_audio_quality\", \"设置音频质量\")), (221, (\"set_live_streaming\", \"设置边录边传开关\")), (222, (\"set_device_log\", \"设置设备日志开关\")), (223, (\"set_serial_log\", \"设置串口日志开关\")), (224, (\"activate_device\", \"激活设备\")), (225, (\"deactivate_device\", \"取消硬件激活\")), (226, (\"erase_device_contents\", \"清空设备内容\")), (229, (\"set_maximum_recording_duration\", \"设置单个录音文件最长时长\")), (280, (\"reboot_device\", \"重启设备\")), (300, (\"download_file\", \"下载文件\")), (301, (\"file_transfer_end\", \"文件传输结束通知\")), (302, (\"query_file_page\", \"查询文件列表分页\")), (304, (\"query_file_count\", \"查询文件数量\")), (305, (\"delete_device_file\", \"删除设备文件\")), (306, (\"stop_file_transfer\", \"停止文件传输\")), (307, (\"start_live_audio\", \"开始实时音频接收\")), (308, (\"live_audio_end\", \"实时音频结束通知\")), (309, (\"stop_live_audio\", \"停止实时音频接收\")), (400, (\"prepare_firmware_update\", \"准备固件升级\")), (401, (\"confirm_firmware_range\", \"确认固件传输区间\")), (402, (\"finish_firmware_range\", \"完成固件区间传输\")), (403, (\"firmware_update_status\", \"固件升级状态通知\")), (1001, (\"submit_device_signature\", \"提交设备签名\")), (1002, (\"negotiate_session\", \"协商安全会话\")), (1003, (\"confirm_secure_session\", \"确认安全会话\"))]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
-      "offset": 7064,
+      "offset": 7660,
       "length": 2688,
       "value": "[(1001, (\"bluetooth_unavailable\", \"蓝牙不可用\")), (1002, (\"scan_timed_out\", \"扫描超时\")), (1003, (\"connection_failed\", \"连接或传输写入失败\")), (1004, (\"device_bound_to_another_user\", \"设备属于其他用户\")), (1005, (\"connection_busy\", \"当前连接或操作繁忙\")), (1007, (\"binding_rejected\", \"绑定请求被拒绝\")), (1008, (\"unbinding_requires_ready_connection\", \"解绑需要已就绪连接\")), (1009, (\"cloud_unbind_failed\", \"云端解绑失败\")), (1011, (\"unbinding_operation_conflict\", \"解绑与当前操作冲突\")), (1012, (\"authentication_credential_invalid_or_expired\", \"登录凭据无效或已过期\")), (1013, (\"identity_provider_unavailable\", \"身份适配器不可用\")), (1014, (\"device_not_bound\", \"设备未绑定或没有重连记录\")), (1015, (\"invalid_configuration\", \"SDK 配置无效\")), (1016, (\"stale_discovery\", \"扫描设备快照已过期\")), (1017, (\"operation_cancelled\", \"SDK 操作已取消，不代表设备已停止或回滚\")), (1018, (\"identity_timed_out\", \"身份操作超时\")), (1101, (\"not_connected\", \"设备尚未就绪\")), (1102, (\"command_timed_out\", \"命令超时，执行结果未确认\")), (1103, (\"invalid_device_response\", \"设备响应无效\")), (1104, (\"unsupported_feature\", \"功能不受支持\")), (1106, (\"operation_blocked\", \"操作无法提交\")), (1201, (\"invalid_parameter\", \"操作参数无效\")), (1202, (\"device_rejected\", \"设备拒绝命令或回读校验失败\")), (1203, (\"operation_outcome_unknown\", \"操作结果未确认\")), (1204, (\"file_io_failed\", \"本地文件读写失败\")), (1205, (\"incomplete_transfer\", \"数据传输不完整\")), (1206, (\"network_unavailable\", \"Wi-Fi 或网络连接不可用\")), (1207, (\"buffer_overflow\", \"内部缓冲区超过上限\")), (1208, (\"firmware_upgrade_failed\", \"设备报告固件升级失败\")), (1301, (\"ota_recording_active\", \"请先结束录音\")), (1302, (\"ota_file_transfer_active\", \"请等待文件传输完成\")), (1303, (\"ota_live_audio_active\", \"请先结束实时音频\")), (1304, (\"ota_wifi_active\", \"请等待设备恢复蓝牙连接\")), (1305, (\"ota_already_in_progress\", \"请等待当前升级结束\")), (1306, (\"ota_usb_active\", \"请先断开 USB\")), (1307, (\"ota_device_busy\", \"设备忙，请等待当前操作完成\")), (1308, (\"ota_device_state_unavailable\", \"无法确认设备状态，请重新连接后重试\")), (1309, (\"ota_power_insufficient\", \"设备电量不足，请充电后重试\"))]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9816,
+      "offset": 10412,
+      "length": 29,
+      "value": "\"1106:explicitResumeRequired\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 10476,
+      "length": 27,
+      "value": "\"1101:featureRequiresReady\""
+    },
+    {
+      "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
+      "kind": "StringLiteral",
+      "offset": 10536,
       "length": 18,
       "value": "\"1003:connectGATT\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9867,
+      "offset": 10587,
       "length": 23,
       "value": "\"1003:discoverServices\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9925,
+      "offset": 10645,
       "length": 30,
       "value": "\"1003:discoverCharacteristics\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 9997,
+      "offset": 10717,
       "length": 31,
       "value": "\"1003:characteristicProperties\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10070,
+      "offset": 10790,
       "length": 16,
       "value": "\"1003:subscribe\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10129,
+      "offset": 10849,
       "length": 29,
       "value": "\"1003:subscribeNotifications\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10201,
+      "offset": 10921,
       "length": 15,
       "value": "\"1103:auth1003\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10257,
+      "offset": 10977,
       "length": 17,
       "value": "\"1103:authCommit\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10315,
+      "offset": 11035,
       "length": 15,
       "value": "\"1202:auth1001\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10365,
+      "offset": 11085,
       "length": 15,
       "value": "\"1202:auth1002\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10415,
+      "offset": 11135,
       "length": 21,
       "value": "\"1001:scanPermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10474,
+      "offset": 11194,
       "length": 24,
       "value": "\"1001:connectPermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10536,
+      "offset": 11256,
       "length": 22,
       "value": "\"1001:writePermission\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10596,
+      "offset": 11316,
       "length": 20,
       "value": "\"1206:tcpConnection\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10648,
+      "offset": 11368,
       "length": 24,
       "value": "\"1206:tcpConnectTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10705,
+      "offset": 11425,
       "length": 20,
       "value": "\"1106:encodeCommand\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10759,
+      "offset": 11479,
       "length": 25,
       "value": "\"1106:maximumWriteLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10816,
+      "offset": 11536,
       "length": 12,
       "value": "\"1003:write\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10855,
+      "offset": 11575,
       "length": 31,
       "value": "\"1205:downloadPositionMismatch\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10923,
+      "offset": 11643,
       "length": 22,
       "value": "\"1205:livePositionGap\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 10973,
+      "offset": 11693,
       "length": 20,
       "value": "\"1202:deviceCommand\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11027,
+      "offset": 11747,
       "length": 16,
       "value": "\"1202:liveStart\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11077,
+      "offset": 11797,
       "length": 22,
       "value": "\"1202:settingReadback\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11135,
+      "offset": 11855,
       "length": 22,
       "value": "\"1103:integerResponse\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11190,
+      "offset": 11910,
       "length": 15,
       "value": "\"1103:hardware\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11241,
+      "offset": 11961,
       "length": 14,
       "value": "\"1103:opusTOC\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11286,
+      "offset": 12006,
       "length": 16,
       "value": "\"1103:opusCount\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11333,
+      "offset": 12053,
       "length": 19,
       "value": "\"1103:opusDuration\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11383,
+      "offset": 12103,
       "length": 17,
       "value": "\"1103:opusLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11431,
+      "offset": 12151,
       "length": 19,
       "value": "\"1103:opusChannels\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11483,
+      "offset": 12203,
       "length": 19,
       "value": "\"1103:resumeOffset\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11538,
+      "offset": 12258,
       "length": 17,
       "value": "\"1103:wifiHeader\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11590,
+      "offset": 12310,
       "length": 19,
       "value": "\"1103:wifiChecksum\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11646,
+      "offset": 12366,
       "length": 21,
       "value": "\"1103:wifiFileLength\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11701,
+      "offset": 12421,
       "length": 24,
       "value": "\"1103:downloadStartFile\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11763,
+      "offset": 12483,
       "length": 25,
       "value": "\"1003:connectionDeadline\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11827,
+      "offset": 12547,
       "length": 15,
       "value": "\"1018:identity\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11879,
+      "offset": 12599,
       "length": 23,
       "value": "\"1013:identityProvider\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11938,
+      "offset": 12658,
       "length": 22,
       "value": "\"1013:deviceSignature\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 11999,
+      "offset": 12719,
       "length": 18,
       "value": "\"1013:userKeyPair\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12052,
+      "offset": 12772,
       "length": 21,
       "value": "\"1012:checkOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12112,
+      "offset": 12832,
       "length": 23,
       "value": "\"1012:connectOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12174,
+      "offset": 12894,
       "length": 21,
       "value": "\"1004:checkOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12228,
+      "offset": 12948,
       "length": 23,
       "value": "\"1004:connectOwnership\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12284,
+      "offset": 13004,
       "length": 30,
       "value": "\"1203:downloadStopUnconfirmed\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12350,
+      "offset": 13070,
       "length": 25,
       "value": "\"1207:downloadWriterSlow\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12409,
+      "offset": 13129,
       "length": 24,
       "value": "\"1207:audioConsumerSlow\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12463,
+      "offset": 13183,
       "length": 22,
       "value": "\"1205:liveIdleTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12513,
+      "offset": 13233,
       "length": 18,
       "value": "\"1205:firmwareEOF\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12566,
+      "offset": 13286,
       "length": 18,
       "value": "\"1205:otaCoverage\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12623,
+      "offset": 13343,
       "length": 26,
       "value": "\"1205:otaPrematureSuccess\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12688,
+      "offset": 13408,
       "length": 22,
       "value": "\"1208:deviceOTAStatus\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12744,
+      "offset": 13464,
       "length": 25,
       "value": "\"1206:hotspotJoinTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12800,
+      "offset": 13520,
       "length": 25,
       "value": "\"1206:wifiConnectTimeout\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12859,
+      "offset": 13579,
       "length": 17,
       "value": "\"1206:tcpConnect\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12908,
+      "offset": 13628,
       "length": 24,
       "value": "\"1204:diagnosticStorage\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12957,
+      "offset": 13677,
       "length": 16,
       "value": "\"1204:featureIO\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "StringLiteral",
-      "offset": 12998,
+      "offset": 13718,
       "length": 14,
       "value": "\"1204:feature\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Internal\/DiagnosticSemantics.swift",
       "kind": "Dictionary",
-      "offset": 17946,
+      "offset": 18849,
       "length": 802,
       "value": "[(1, (\"query_setting\", \"查询设备设置\")), (2, (\"set_setting\", \"修改设备设置\")), (3, (\"control_recording\", \"查询或控制录音\")), (4, (\"query_file_count\", \"查询文件数量\")), (5, (\"query_file_page\", \"查询文件分页\")), (6, (\"list_files\", \"读取完整文件列表\")), (7, (\"delete_file\", \"删除设备文件\")), (8, (\"download_file\", \"下载文件\")), (9, (\"start_live_audio\", \"开始实时音频\")), (10, (\"stop_live_audio\", \"停止实时音频\")), (11, (\"open_wifi\", \"开启 Wi-Fi 快传\")), (12, (\"close_wifi\", \"关闭 Wi-Fi 快传\")), (13, (\"update_firmware\", \"更新固件\")), (15, (\"update_bluetooth_firmware\", \"更新蓝牙固件\")), (14, (\"maintain_device\", \"设备维护\"))]"
     },
@@ -26865,98 +27131,98 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 10209,
+      "offset": 10309,
       "length": 13,
       "value": "\"unspecified\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 11661,
+      "offset": 11761,
       "length": 10,
       "value": "\"WaveNote\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 12196,
+      "offset": 12296,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 12702,
+      "offset": 12802,
       "length": 11,
       "value": "1"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 12715,
+      "offset": 12815,
       "length": 11,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 16227,
+      "offset": 16327,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 16255,
+      "offset": 16355,
       "length": 1,
       "value": "7"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 16281,
+      "offset": 16381,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 16285,
+      "offset": 16385,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 16292,
+      "offset": 16392,
       "length": 4,
       "value": "1024"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 17558,
+      "offset": 17658,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 18338,
+      "offset": 18438,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 18520,
+      "offset": 18620,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 19120,
+      "offset": 19220,
       "length": 4,
       "value": "true"
     },
@@ -26965,7 +27231,7 @@
       "kind": "StringLiteral",
       "offset": 419,
       "length": 7,
-      "value": "\"0.3.1\""
+      "value": "\"0.3.2\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
@@ -27005,112 +27271,112 @@
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 16117,
+      "offset": 16307,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "StringLiteral",
-      "offset": 17037,
+      "offset": 17227,
       "length": 21,
       "value": "\"cn.wavenote.storage\""
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 21096,
+      "offset": 21286,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 21152,
+      "offset": 21342,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 21187,
+      "offset": 21377,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 21278,
+      "offset": 21468,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 21319,
+      "offset": 21509,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 21387,
+      "offset": 21577,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "Array",
-      "offset": 21449,
+      "offset": 21639,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 21981,
+      "offset": 22171,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 30423,
+      "offset": 30759,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 66276,
+      "offset": 66612,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 66312,
+      "offset": 66648,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 66348,
+      "offset": 66684,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 67042,
+      "offset": 67378,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/yj\/Desktop\/wavenote-sdk\/ios\/Sources\/WaveNoteSDK\/WaveNoteSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 67073,
+      "offset": 67409,
       "length": 5,
       "value": "false"
     },
